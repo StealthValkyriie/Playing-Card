@@ -1,0 +1,14 @@
+.card
+{
+    height: 880px;
+    width: 630px;
+    background-color: black;
+    padding: 20px 0px 0px 20px;
+}
+
+.content
+{
+    background-color: gold;
+    height: 840px;
+    width: 610px
+}
